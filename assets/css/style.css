@@ -118,6 +118,13 @@ p{margin:0 0 1em}
 .card__body h4{font-size:1.02rem}
 .card__body p{color:var(--muted);font-size:.9rem;flex:1}
 
+
+/* What I do */
+.do-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;margin-top:2rem}
+.do-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.25rem;box-shadow:var(--shadow)}
+.do-card h3{font-size:1.02rem;margin:0 0 .55rem;font-weight:800}
+.do-card p{color:var(--ink-2);font-size:.92rem;margin:0}
+
 /* Skills */
 .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin-top:2rem}
 .skill{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
@@ -154,7 +161,8 @@ p{margin:0 0 1em}
 
 /* Responsive */
 @media (max-width:1024px){
-  .grid,.skills{grid-template-columns:repeat(2,1fr)}
+  .grid,.skills,.do-grid{grid-template-columns:repeat(2,1fr)}
+  .do-grid .do-card:last-child{grid-column:span 2}
   .feature,.feature--reverse{grid-template-columns:1fr}
   .feature--reverse .feature__media{order:0}
 }
@@ -174,7 +182,8 @@ p{margin:0 0 1em}
   .section{padding:4rem 0}
 }
 @media (max-width:520px){
-  .grid,.skills{grid-template-columns:1fr}
+  .grid,.skills,.do-grid{grid-template-columns:1fr}
+  .do-grid .do-card:last-child{grid-column:auto}
   .brand__name{display:none}
   .badge{font-size:.7rem;padding:.45rem .7rem}.badge strong{font-size:.85rem}
   .footer__inner{flex-direction:column;gap:.5rem;align-items:center}

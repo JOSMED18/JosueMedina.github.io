@@ -10,20 +10,19 @@
     "nav.certs": "Certificaciones",
     "nav.contact": "Contacto",
     "hero.location": "Managua, Nicaragua",
-    "hero.role": "Líder de IA Aplicada y Analítica de Datos",
-    "hero.lead": "Diseño, opero y establezco el gobierno de equipos de agentes de IA que automatizan flujos de reporte, investigación y entrega, con supervisión humana, acceso de solo lectura a los datos y aprobación previa a cada envío. Transformo operaciones basadas en datos en capacidades de IA confiables, auditables y orientadas a la decisión.",
+    "hero.role": "Desarrollador Power BI y Analista de Datos | IA Aplicada",
+    "hero.lead": "Construyo dashboards en Power BI con modelos de datos sólidos y DAX, diseño el ETL que los alimenta y presento los hallazgos para que los equipos puedan actuar. Trabajo con las partes interesadas para definir los KPIs que importan, y uso IA aplicada para automatizar la parte repetitiva de los reportes.",
     "hero.cta1": "Ver proyectos",
     "hero.cta2": "Contáctame",
     "badge.dp600": "Fabric Analytics Engineer",
-    "badge.mit": "MicroMasters · Cadena de suministro",
-    "stat1": "liberadas por día con automatización con IA",
-    "stat2": "agentes de IA especializados diseñados y gobernados",
-    "stat3": "años en analítica y BI",
+    "stat1": "Certificado Microsoft · Power BI y Fabric",
+    "stat2": "años en analítica y Power BI",
+    "stat3": "liberadas por día con automatización",
     "stat4": "idiomas de trabajo",
     "about.kicker": "Sobre mí",
-    "about.title": "Analítica, automatización e IA con gobierno integrado",
-    "about.p1": "Soy Ingeniero Industrial especializado en analítica de datos y automatización con IA. Hoy dirijo un equipo de agentes de IA con roles especializados (reportes en Excel, arquitectura y visuales en Power BI, ingesta en BigQuery, investigación, programación y diseño), mientras soy responsable de la priorización, el control de calidad y el gobierno.",
-    "about.p2": "Mi enfoque es que la IA sea útil en entornos regulados y basados en datos: supervisión humana por defecto, acceso de solo lectura a los datos, respaldos obligatorios antes de cada cambio y trazabilidad completa mediante Power Query, sin valores pegados.",
+    "about.title": "Power BI, pipelines de datos y análisis — con IA donde aporta",
+    "about.p1": "Soy Ingeniero Industrial y analista de datos. Construyo reportes de Power BI de extremo a extremo — del modelo de datos y el DAX hasta los visuales — y diseño el ETL que los alimenta, con Power Query, BigQuery y Microsoft Fabric. Trabajo con las partes interesadas en los requerimientos y la definición de KPIs, y presento los resultados para facilitar las decisiones.",
+    "about.p2": "Cuando el trabajo es repetitivo, lo automatizo con agentes de IA bajo un marco de supervisión humana: acceso de solo lectura a los datos, aprobación antes de enviar o cambiar algo, respaldos obligatorios y trazabilidad completa mediante Power Query.",
     "exp.kicker": "Experiencia",
     "exp.title": "Dónde he trabajado",
     "contractor": "Contratista",
@@ -60,6 +59,18 @@
     "p3.desc": "Datos obtenidos de Kaggle. Vistas en SQL y un dashboard en Power BI con hallazgos sobre órdenes, tiempo de entrega, categorías, empleados y socios comerciales.",
     "p4.title": "Predicción de Precios de Autos",
     "p4.desc": "Predicción del precio de distintos autos con análisis de correlación y regresión lineal múltiple, verificando los supuestos de la regresión.",
+    "do.kicker": "Qué hago",
+    "do.title": "En qué trabajo",
+    "do1.title": "Power BI y modelado de datos",
+    "do1.desc": "Esquemas en estrella, medidas DAX, modelos semánticos y reportes interactivos: desde el primer requerimiento hasta un dashboard que la gente realmente usa.",
+    "do2.title": "ETL e ingeniería de datos",
+    "do2.desc": "Pipelines confiables con Power Query, BigQuery SQL, Microsoft Fabric y Data Factory, para que los reportes se actualicen desde fuentes limpias y documentadas.",
+    "do3.title": "Presentación de datos y storytelling",
+    "do3.desc": "Diseño, jerarquía y visuales que comunican el punto con rapidez, incluidos visuales HTML personalizados en DAX cuando un gráfico estándar no alcanza.",
+    "do4.title": "Análisis de negocio",
+    "do4.desc": "Me siento con las partes interesadas para recoger requerimientos, definir los KPIs que importan para la decisión y convertir los hallazgos en recomendaciones claras.",
+    "do5.title": "Automatización con IA aplicada",
+    "do5.desc": "Diseño y gobierno equipos de agentes de IA que asumen el trabajo recurrente de reportes e investigación, con supervisión humana antes de enviar o modificar algo.",
     "skills.kicker": "Habilidades",
     "skills.title": "Herramientas",
     "skills.ai": "IA aplicada",
@@ -67,14 +78,15 @@
     "s.prompts": "Ingeniería de system prompts",
     "s.hitl": "Gobierno human-in-the-loop",
     "s.qc": "Control de calidad de salidas",
-    "skills.bi": "BI y analítica",
     "s.html": "Visuales HTML en DAX",
-    "skills.data": "Ingeniería de datos",
+    "s.model": "Modelado de datos",
+    "s.req": "Levantamiento de requerimientos",
+    "skills.data": "ETL e ingeniería de datos",
     "s.scraping": "Web scraping",
-    "skills.biz": "Negocio",
+    "skills.biz": "Análisis de negocio",
     "s.scm": "Analítica de cadena de suministro",
     "s.forecast": "Pronósticos",
-    "s.kpi": "Diseño de KPIs",
+    "s.kpi": "Definición de KPIs",
     "s.pm": "Gestión de proyectos",
     "certs.kicker": "Certificaciones y educación",
     "certs.title": "Credenciales",
@@ -85,21 +97,19 @@
     "edu.sub": "Educación",
     "edu1.title": "Lic. Ingeniería Industrial",
     "edu1.sub": "Universidad Casimiro Sotelo, 2019–2025",
-    "edu2.title": "MITx MicroMasters® en Supply Chain Management",
-    "edu2.sub": "Cursos completados: Supply Chain Fundamentals, Supply Chain Analytics",
     "lang.sub": "Idiomas",
     "lang.es": "Español",
     "lang.native": "Nativo",
     "lang.en": "Inglés",
     "lang.fr": "Francés",
     "contact.title": "Trabajemos juntos",
-    "contact.lead": "Abierto a roles y proyectos de liderazgo en IA, analítica y BI. La forma más rápida de contactarme es por correo.",
+    "contact.lead": "Abierto a roles y proyectos de Power BI, analítica e IA aplicada. La forma más rápida de contactarme es por correo.",
     "footer.top": "Volver arriba ↑"
   };
 
   var META = {
-    en: { title: "Josué Medina | Applied AI Lead & Data Analyst" },
-    es: { title: "Josué Medina | Líder de IA Aplicada y Analítica de Datos" }
+    en: { title: "Josué Medina | Power BI Developer & Data Analyst | Applied AI" },
+    es: { title: "Josué Medina | Desarrollador Power BI y Analista de Datos | IA Aplicada" }
   };
 
   var nodes = Array.prototype.slice.call(document.querySelectorAll("[data-i18n]"));
@@ -153,7 +163,7 @@
   onScroll();
 
   // Reveal on scroll
-  var revealEls = document.querySelectorAll(".section h2, .timeline__item, .feature, .card, .skill, .creds > div, .stat");
+  var revealEls = document.querySelectorAll(".section h2, .timeline__item, .feature, .card, .skill, .do-card, .creds > div, .stat");
   if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     revealEls.forEach(function (el) { el.classList.add("reveal"); });
     var io = new IntersectionObserver(function (entries) {
