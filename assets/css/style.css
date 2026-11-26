@@ -154,6 +154,15 @@ p{margin:0 0 1em}
 .footer a{text-decoration:none}
 .footer a:hover{color:#fff}
 
+.social__phone{padding:.15rem;border-radius:999px}
+.social__phone svg{width:20px;height:20px}
+.contact .social{justify-content:center;margin:1.4rem 0 0;color:#E2E8F0}
+.contact .social a{color:#E2E8F0}
+.contact .social a:hover{color:#fff}
+.feature__media video{width:100%;height:auto;display:block;background:#0B1220;border-radius:inherit}
+
+
+
 /* Reveal */
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
 .reveal.is-visible{opacity:1;transform:none}
