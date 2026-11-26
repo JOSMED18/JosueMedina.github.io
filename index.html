@@ -1,192 +1,310 @@
-<!DOCTYPE HTML>
-<!--
-	Solid State by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Josué Medina</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Josué Medina | Applied AI Lead &amp; Data Analyst</title>
+  <meta name="description" content="Josué Medina, Applied AI Lead and Data Analyst in Managua, Nicaragua. Power BI, Microsoft Fabric, BigQuery, Python and AI agent automation.">
+  <meta property="og:title" content="Josué Medina | Applied AI Lead & Data Analyst">
+  <meta property="og:description" content="Power BI, Microsoft Fabric, BigQuery and AI agent automation. Portfolio and projects.">
+  <meta property="og:image" content="images/josue.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
-		<!-- Page Wrapper -->
-			<div id="page-wrapper">
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Josué Medina">
+        <span class="brand__mark">JM</span><span class="brand__name">Josué Medina</span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Main">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#certifications" data-i18n="nav.certs">Certifications</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <div class="lang" role="group" aria-label="Language / Idioma">
+          <button type="button" class="lang__btn is-active" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang__btn" data-set-lang="es" aria-pressed="false">ES</button>
+        </div>
+        <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-				<!-- Header -->
-					<header id="header" class="alt">
-						<h1><a href="index.html">Josué Medina ✝️| Data Analyst</a></h1>
-						<!--<nav>
-							<a href="#menu">Menu</a>
-						</nav>-->
-					</header>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow"><span class="dot"></span><span data-i18n="hero.location">Managua, Nicaragua</span></p>
+          <h1>Josué Medina</h1>
+          <p class="hero__role" data-i18n="hero.role">Applied AI Lead &amp; Data Analyst</p>
+          <p class="hero__lead" data-i18n="hero.lead">I design, run and govern teams of AI agents that automate reporting, research and delivery — with human oversight, read-only data access and approval before anything is sent. I turn data operations into reliable, auditable, decision-ready AI capabilities.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#projects" data-i18n="hero.cta1">View projects</a>
+            <a class="btn btn--ghost" href="mailto:josuemedina0402@gmail.com" data-i18n="hero.cta2">Get in touch</a>
+          </div>
+          <ul class="social" aria-label="Links">
+            <li><a href="https://www.linkedin.com/in/josuemed/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a></li>
+            <li><a href="https://github.com/JOSMED18" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .3"/></svg>GitHub</a></li>
+            <li><a href="mailto:josuemedina0402@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13zm2.3-.5 7.7 6.16L19.7 5H4.3zM20 6.8l-7.38 5.9a1 1 0 0 1-1.24 0L4 6.8v11.7c0 .28.22.5.5.5h15a.5.5 0 0 0 .5-.5V6.8z"/></svg>Email</a></li>
+          </ul>
+        </div>
+        <div class="hero__photo">
+          <div class="photo-frame">
+            <img src="images/josue.jpg" alt="Josué Medina" width="400" height="400">
+          </div>
+          <div class="badge badge--a"><strong>DP-600</strong><span data-i18n="badge.dp600">Fabric Analytics Engineer</span></div>
+          <div class="badge badge--b"><strong>MITx</strong><span data-i18n="badge.mit">MicroMasters · Supply Chain</span></div>
+        </div>
+      </div>
+      <div class="container stats">
+        <div class="stat"><strong>2–4 h</strong><span data-i18n="stat1">freed per day through AI automation</span></div>
+        <div class="stat"><strong>~12</strong><span data-i18n="stat2">specialised AI agents designed &amp; governed</span></div>
+        <div class="stat"><strong>4</strong><span data-i18n="stat3">years in analytics &amp; BI</span></div>
+        <div class="stat"><strong>EN · ES · FR</strong><span data-i18n="stat4">working languages</span></div>
+      </div>
+    </section>
 
-				<!-- Menu
-					<nav id="menu">
-						<div class="inner">
-							<h2>Menu</h2>
-							<ul class="links">
-								<li><a href="index.html">Home</a></li>
-								<li><a href="generic.html">Generic</a></li>
-								<li><a href="elements.html">Elements</a></li>
-								<li><a href="#">Log In</a></li>
-								<li><a href="#">Sign Up</a></li>
-							</ul>
-							<a href="#" class="close">Close</a>
-						</div>
-					</nav> -->
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div>
+          <p class="kicker" data-i18n="about.kicker">About</p>
+          <h2 data-i18n="about.title">Analytics, automation and AI with governance built in</h2>
+        </div>
+        <div class="about__body">
+          <p data-i18n="about.p1">I'm an Industrial Engineer specialised in data analytics and AI automation. Today I lead a team of AI agents with specialised roles — Excel reporting, Power BI architecture and visuals, BigQuery ingestion, research, coding and design — while I own prioritisation, quality control and governance.</p>
+          <p data-i18n="about.p2">My focus is making AI useful in regulated, data-driven environments: human-in-the-loop by default, read-only access to data, mandatory backups before every change and full traceability through Power Query — no pasted values.</p>
+        </div>
+      </div>
+    </section>
 
-				<!-- Banner -->
-					<section id="banner">
-						<div class="inner">
-							<div class="logo"><span class="icon fa-moon"></span></div>
-							<h2>Hi! I'm Josué Medina</h2>
-							<p>This is my portfolio <a href="https://www.linkedin.com/in/josuemed/">(LinkedIn)</a></p>
-						</div>
-					</section>
+    <!-- Experience -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <p class="kicker" data-i18n="exp.kicker">Experience</p>
+        <h2 data-i18n="exp.title">Where I've worked</h2>
+        <ol class="timeline">
+          <li class="timeline__item">
+            <div class="timeline__meta"><span data-i18n="exp1.date">Aug 2024 — Present</span></div>
+            <div class="timeline__card">
+              <h3><span data-i18n="exp1.role">Senior Data Analyst</span> · Survey.com <span class="tag" data-i18n="contractor">Contractor</span></h3>
+              <ul>
+                <li data-i18n="exp1.b1">Designed and lead a team of ~12 AI agents with specialised roles (Excel reporting, Power BI architecture and visuals, BigQuery ingestion, research, coding and design), owning prioritisation, governance and quality control.</li>
+                <li data-i18n="exp1.b2">Automated recurring data ingestion, exports, KPI calculation, report formatting and email drafting, freeing 2–4 hours a day (25–50% of the workday) now spent on review, process design and better data presentation.</li>
+                <li data-i18n="exp1.b3">Defined and implemented a human-in-the-loop AI governance framework: read-only data access, human approval before sending or changing information, mandatory backups before every change and traceability through Power Query.</li>
+                <li data-i18n="exp1.b4">Run the end-to-end analytics cycle with BigQuery SQL, Microsoft Fabric, Power BI and Power Query / Power Pivot: modelling, discrepancy investigation and recommendations for project launch and follow-up.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <div class="timeline__meta"><span data-i18n="exp2.date">May 2023 — Aug 2024</span></div>
+            <div class="timeline__card">
+              <h3><span data-i18n="exp2.role">Data Analyst</span> · Design House Ideal <span class="tag" data-i18n="contractor">Contractor</span></h3>
+              <ul>
+                <li data-i18n="exp2.b1">Built, modified and maintained Power BI reports with DAX and Power Query for every campaign.</li>
+                <li data-i18n="exp2.b2">Set up processes and database structures to collect, store and refresh the Analytics department's datasets.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <div class="timeline__meta"><span data-i18n="exp3.date">Nov 2022 — May 2023</span></div>
+            <div class="timeline__card">
+              <h3><span data-i18n="exp3.role">Sales Analyst</span> · Kouture S.A.</h3>
+              <ul>
+                <li data-i18n="exp3.b1">Designed and coded a sales-KPI entry form with Excel and Python, and managed the department's database and reports to present indicators faster.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
 
-				<!-- Wrapper -->
-					<section id="wrapper">
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="kicker" data-i18n="proj.kicker">Projects</p>
+        <h2 data-i18n="proj.title">Featured dashboards</h2>
+        <p class="section__intro" data-i18n="proj.intro">Power BI projects published as PBIP source (TMDL semantic model + PBIR report), with HTML visuals written in DAX.</p>
 
-						<!-- One -->
-							<section id="one" class="wrapper spotlight style1">
-								<div class="inner">
-									<a href="https://github.com/JOSMED18/Earthquakes-Web-Scraping" class="image"><img src="images/Web Scraping - Earthquakes.png" alt="" /></a>
-									<div class="content">
-										<h2 class="major">Earthquake Data Web Scraping</h2>
-										<p>This data was collected using Python web scraping from four different countries and saved into SQL weekly for more than two months. Feel free to take a look at the Tableau dashboard!</p>
-										<a href="https://github.com/JOSMED18/Earthquakes-Web-Scraping" class="special">Learn more</a>
-									</div>
-								</div>
-							</section>
+        <div class="featured">
+          <article class="feature">
+            <a class="feature__media" href="https://github.com/JOSMED18/Apex-Sales-Logistics" target="_blank" rel="noopener">
+              <img src="images/projects/apex-overview.jpg" alt="Apex Sales Logistics Power BI dashboard — overview page" loading="lazy" width="1400" height="788">
+            </a>
+            <div class="feature__body">
+              <div class="chips"><span class="chip chip--accent" data-i18n="chip.concept">Concept project</span><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip" data-i18n="chip.forecast">Forecasting</span></div>
+              <h3>Apex Sales Logistics</h3>
+              <p data-i18n="apex.desc">Sales and delivery performance for a fictional B2B distributor. Three pages answer two operational questions: are we above or below our recent trend, and are we shipping on time? Includes this-week vs last-4-weeks KPIs, a 12-week seasonal forecast with likely range, an on-time what-if parameter and lead-time analysis by ship mode, segment, region and product.</p>
+              <a class="link" href="https://github.com/JOSMED18/Apex-Sales-Logistics" target="_blank" rel="noopener"><span data-i18n="cta.repo">View repository</span> →</a>
+            </div>
+          </article>
 
-						<!-- Two -->
-							<section id="two" class="wrapper alt spotlight style2">
-								<div class="inner">
-									<a href="https://github.com/JOSMED18/Canasta-Basica-Nic" class="image"><img src="images/Dashboard - CB v2.png" alt="" /></a>
-									<div class="content">
-										<h2 class="major">Nicaragua Basic Basket Analysis (Spanish)</h2>
-										<p>Insights on Nicaragua basic basket of the last 2 decades. Take a look at the PowerBI dashboard! This data was gathered using Python web scraping from INIDE, the institute that publish the data each month.</p>
-										<a href="https://github.com/JOSMED18/Canasta-Basica-Nic" class="special">Learn more</a>
-									</div>
-								</div>
-							</section>
+          <article class="feature feature--reverse">
+            <a class="feature__media" href="https://github.com/JOSMED18/Games-Sales-Dashboard" target="_blank" rel="noopener">
+              <img src="images/projects/games-sales.jpg" alt="Video Game Sales Power BI dashboard" loading="lazy" width="1400" height="758">
+            </a>
+            <div class="feature__body">
+              <div class="chips"><span class="chip">Power BI</span><span class="chip" data-i18n="chip.html">HTML visuals</span><span class="chip">Power Query</span><span class="chip">Python</span></div>
+              <h3 data-i18n="games.title">Video Game Sales</h3>
+              <p data-i18n="games.desc">Four decades of video game sales (1980–2015) in one interactive view: a clickable publisher wall, a globe that rotates to the selected region, a publisher detail panel, the best-selling game of each era and a guided in-report tutorial. Backed by an exploratory analysis in Python.</p>
+              <a class="link" href="https://github.com/JOSMED18/Games-Sales-Dashboard" target="_blank" rel="noopener"><span data-i18n="cta.repo">View repository</span> →</a>
+            </div>
+          </article>
+        </div>
 
-						<!-- Three -->
-							<section id="three" class="wrapper spotlight style3">
-								<div class="inner">
-									<a href="https://github.com/JOSMED18/MySQL_Business_Analysis" class="image"><img src="images/SQL - PROJECT - BI DASHBOARD.png" alt="" /></a>
-									<div class="content">
-										<h2 class="major">Business Analysis using SQL and PowerBI</h2>
-										<p>This data was gathered from Kaggle.This is a simple and powerful analysis of the data with meaningful insights on orders, lead time, categories and business partners. Take a look at the PowerBI dashboard and feel free to interact with it!</p>
-										<a href="https://github.com/JOSMED18/MySQL_Business_Analysis" class="special">Learn more</a>
-									</div>
-								</div>
-							</section>
+        <h3 class="subhead" data-i18n="proj.more">More projects</h3>
+        <div class="grid">
+          <article class="card">
+            <a class="card__media" href="https://github.com/JOSMED18/Earthquakes-Web-Scraping" target="_blank" rel="noopener"><img src="images/projects/earthquakes.jpg" alt="Earthquake data dashboard" loading="lazy"></a>
+            <div class="card__body">
+              <div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Tableau</span></div>
+              <h4 data-i18n="p1.title">Earthquake Data Web Scraping</h4>
+              <p data-i18n="p1.desc">Data collected with Python web scraping from four countries and saved into SQL weekly for more than two months, visualised in Tableau.</p>
+              <a class="link" href="https://github.com/JOSMED18/Earthquakes-Web-Scraping" target="_blank" rel="noopener"><span data-i18n="cta.repo">View repository</span> →</a>
+            </div>
+          </article>
+          <article class="card">
+            <a class="card__media" href="https://github.com/JOSMED18/Canasta-Basica-Nic" target="_blank" rel="noopener"><img src="images/projects/basic-basket.jpg" alt="Nicaragua basic basket Power BI dashboard" loading="lazy"></a>
+            <div class="card__body">
+              <div class="chips"><span class="chip">Python</span><span class="chip">Power BI</span></div>
+              <h4 data-i18n="p2.title">Nicaragua Basic Basket Analysis</h4>
+              <p data-i18n="p2.desc">Two decades of Nicaragua's basic basket, scraped with Python from INIDE (the institute that publishes it monthly) and analysed in Power BI. Dashboard in Spanish.</p>
+              <a class="link" href="https://github.com/JOSMED18/Canasta-Basica-Nic" target="_blank" rel="noopener"><span data-i18n="cta.repo">View repository</span> →</a>
+            </div>
+          </article>
+          <article class="card">
+            <a class="card__media" href="https://github.com/JOSMED18/MySQL_Business_Analysis" target="_blank" rel="noopener"><img src="images/projects/sql-business.jpg" alt="SQL and Power BI business analysis dashboard" loading="lazy"></a>
+            <div class="card__body">
+              <div class="chips"><span class="chip">MySQL</span><span class="chip">Power BI</span></div>
+              <h4 data-i18n="p3.title">Business Analysis using SQL and Power BI</h4>
+              <p data-i18n="p3.desc">Data gathered from Kaggle. SQL views and a Power BI dashboard with insights on orders, lead time, categories, employees and business partners.</p>
+              <a class="link" href="https://github.com/JOSMED18/MySQL_Business_Analysis" target="_blank" rel="noopener"><span data-i18n="cta.repo">View repository</span> →</a>
+            </div>
+          </article>
+          <article class="card">
+            <a class="card__media" href="https://github.com/JOSMED18/Car_Price_Prediction_Machine_Learning" target="_blank" rel="noopener"><img src="images/projects/car-price.jpg" alt="Correlation matrix for car price prediction" loading="lazy"></a>
+            <div class="card__body">
+              <div class="chips"><span class="chip">Python</span><span class="chip" data-i18n="chip.ml">Machine learning</span></div>
+              <h4 data-i18n="p4.title">Car Price Prediction</h4>
+              <p data-i18n="p4.desc">Price prediction for different cars with correlation analysis and multiple linear regression, checking the regression assumptions.</p>
+              <a class="link" href="https://github.com/JOSMED18/Car_Price_Prediction_Machine_Learning" target="_blank" rel="noopener"><span data-i18n="cta.repo">View repository</span> →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-						<!-- Four -->
-						<section id="Four" class="wrapper alt spotlight style2">
-							<div class="inner">
-								<a href="https://github.com/JOSMED18/Car_Price_Prediction_Machine_Learning" class="image"><img src="images/Correlation_Matrix.png" alt="" /></a>
-								<div class="content">
-									<h2 class="major">Car Price Prediction</h2>
-									<p>Prediction of price for different cars with correlation analysis and multiple linear regression</p>
-									<a href="https://github.com/JOSMED18/Car_Price_Prediction_Machine_Learning" class="special">Learn more</a>
-								</div>
-							</div>
-						</section>
-						<!-- Four -->
-							<!--<section id="four" class="wrapper alt style1">
-								<div class="inner">
-									<h2 class="major">Vitae phasellus</h2>
-									<p>Cras mattis ante fermentum, malesuada neque vitae, eleifend erat. Phasellus non pulvinar erat. Fusce tincidunt, nisl eget mattis egestas, purus ipsum consequat orci, sit amet lobortis lorem lacus in tellus. Sed ac elementum arcu. Quisque placerat auctor laoreet.</p>
-									<section class="features">
-										<article>
-											<a href="#" class="image"><img src="images/pic04.jpg" alt="" /></a>
-											<h3 class="major">Sed feugiat lorem</h3>
-											<p>Lorem ipsum dolor sit amet, consectetur adipiscing vehicula id nulla dignissim dapibus ultrices.</p>
-											<a href="#" class="special">Learn more</a>
-										</article>
-										<article>
-											<a href="#" class="image"><img src="images/pic05.jpg" alt="" /></a>
-											<h3 class="major">Nisl placerat</h3>
-											<p>Lorem ipsum dolor sit amet, consectetur adipiscing vehicula id nulla dignissim dapibus ultrices.</p>
-											<a href="#" class="special">Learn more</a>
-										</article>
-										<article>
-											<a href="#" class="image"><img src="images/pic06.jpg" alt="" /></a>
-											<h3 class="major">Ante fermentum</h3>
-											<p>Lorem ipsum dolor sit amet, consectetur adipiscing vehicula id nulla dignissim dapibus ultrices.</p>
-											<a href="#" class="special">Learn more</a>
-										</article>
-										<article>
-											<a href="#" class="image"><img src="images/pic07.jpg" alt="" /></a>
-											<h3 class="major">Fusce consequat</h3>
-											<p>Lorem ipsum dolor sit amet, consectetur adipiscing vehicula id nulla dignissim dapibus ultrices.</p>
-											<a href="#" class="special">Learn more</a>
-										</article>
-									</section>
-									<ul class="actions">
-										<li><a href="#" class="button">Browse All</a></li>
-									</ul>
-								</div>
-							</section>
+    <!-- Skills -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <p class="kicker" data-i18n="skills.kicker">Skills</p>
+        <h2 data-i18n="skills.title">Toolkit</h2>
+        <div class="skills">
+          <div class="skill">
+            <h3 data-i18n="skills.ai">Applied AI</h3>
+            <ul class="pills">
+              <li data-i18n="s.agents">AI agent team design &amp; orchestration</li>
+              <li data-i18n="s.prompts">System prompt engineering</li>
+              <li data-i18n="s.hitl">Human-in-the-loop governance</li>
+              <li data-i18n="s.qc">Output quality control</li>
+              <li>ChatGPT · Claude · Gemini · Manus</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3 data-i18n="skills.bi">BI &amp; Analytics</h3>
+            <ul class="pills">
+              <li>Power BI</li><li>DAX</li><li>Power Query (M)</li><li>Power Pivot</li><li data-i18n="s.html">HTML visuals in DAX</li><li>Tableau</li><li>Excel</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3 data-i18n="skills.data">Data engineering</h3>
+            <ul class="pills">
+              <li>Microsoft Fabric</li><li>BigQuery SQL</li><li>MySQL</li><li>Python (pandas)</li><li data-i18n="s.scraping">Web scraping</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3 data-i18n="skills.biz">Business</h3>
+            <ul class="pills">
+              <li data-i18n="s.scm">Supply chain analytics</li><li data-i18n="s.forecast">Forecasting</li><li data-i18n="s.kpi">KPI design</li><li data-i18n="s.pm">Project management</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-					</section> -->
+    <!-- Certifications & Education -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <p class="kicker" data-i18n="certs.kicker">Certifications &amp; education</p>
+        <h2 data-i18n="certs.title">Credentials</h2>
+        <div class="creds">
+          <div>
+            <h3 class="subhead subhead--sm" data-i18n="certs.sub">Certifications</h3>
+            <ul class="cert-list">
+              <li class="cert cert--hl"><span class="cert__issuer">Microsoft</span><strong>Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)</strong><span class="cert__year">2024</span></li>
+              <li class="cert"><span class="cert__issuer">MITx MicroMasters</span><strong>Supply Chain Analytics</strong><span class="cert__year">2023</span></li>
+              <li class="cert"><span class="cert__issuer">MITx MicroMasters</span><strong>Supply Chain Fundamentals</strong><span class="cert__year">2022</span></li>
+              <li class="cert"><span class="cert__issuer">Google</span><strong>Foundations: Data, Data, Everywhere</strong><span class="cert__year">2023</span></li>
+              <li class="cert"><span class="cert__issuer" data-i18n="cert.idb">Inter-American Development Bank</span><strong data-i18n="cert.pmd">Project Management for Development</strong><span class="cert__year">2023</span></li>
+              <li class="cert"><span class="cert__issuer">A2 Aprende y Aplica</span><strong>MySQL</strong><span class="cert__year">2023</span></li>
+              <li class="cert"><span class="cert__issuer">A2 Aprende y Aplica</span><strong>Python</strong><span class="cert__year">2023</span></li>
+              <li class="cert"><span class="cert__issuer">LinkedIn Learning</span><strong>Inventory Management Foundations</strong><span class="cert__year">2022</span></li>
+              <li class="cert"><span class="cert__issuer">LinkedIn Learning</span><strong>Supply Chain Foundations</strong><span class="cert__year">2022</span></li>
+              <li class="cert"><span class="cert__issuer">Udemy</span><strong data-i18n="cert.udemy">Power BI — Data Analysis &amp; Business Intelligence</strong><span class="cert__year">2021</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="subhead subhead--sm" data-i18n="edu.sub">Education</h3>
+            <ul class="edu-list">
+              <li class="edu"><strong data-i18n="edu1.title">B.S. Industrial Engineering</strong><span data-i18n="edu1.sub">Universidad Casimiro Sotelo, 2019–2025</span></li>
+              <li class="edu"><strong data-i18n="edu2.title">MITx MicroMasters® in Supply Chain Management</strong><span data-i18n="edu2.sub">Courses completed: Supply Chain Fundamentals, Supply Chain Analytics</span></li>
+            </ul>
+            <h3 class="subhead subhead--sm" data-i18n="lang.sub">Languages</h3>
+            <ul class="lang-list">
+              <li><strong data-i18n="lang.es">Spanish</strong><span data-i18n="lang.native">Native</span></li>
+              <li><strong data-i18n="lang.en">English</strong><span>B2</span></li>
+              <li><strong data-i18n="lang.fr">French</strong><span>B1</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-				<!-- Footer -->
-					<!--<section id="footer">
-						<div class="inner">
-							<h2 class="major">Get in touch</h2>
-							<p></p>
-							<form method="post" action="#">
-								<div class="fields">
-									<div class="field">
-										<label for="name">Name</label>
-										<input type="text" name="name" id="name" />
-									</div>
-									<div class="field">
-										<label for="email">Email</label>
-										<input type="email" name="email" id="email" />
-									</div>
-									<div class="field">
-										<label for="message">Message</label>
-										<textarea name="message" id="message" rows="4"></textarea>
-									</div>
-								</div>
-								<ul class="actions">
-									<li><input type="submit" value="Send Message" /></li>
-								</ul>
-							</form>
-							<ul class="contact">
-								<li class="icon solid fa-home">
-									Country of residence<br />
-									Nicaragua, Managua<br />
-									
-								</li>
-								<li class="icon solid fa-phone">(505) 7502-8332</li>
-								<li class="icon solid fa-envelope"><a href="">josuemedina0402@gmail.com</a></li>
-								<li class="icon brands fa-linkedin"><a href="https://www.linkedin.com/in/josuemed/">LinkedIn</a></li>
-							</ul>
-							<ul class="copyright">
-								<li>&copy; Untitled Inc. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-							</ul>
-						</div>
-					</section>-->
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container contact__inner">
+        <h2 data-i18n="contact.title">Let's work together</h2>
+        <p data-i18n="contact.lead">Open to AI leadership, analytics and BI roles and projects. The fastest way to reach me is email.</p>
+        <div class="hero__cta hero__cta--center">
+          <a class="btn btn--light" href="mailto:josuemedina0402@gmail.com">josuemedina0402@gmail.com</a>
+          <a class="btn btn--outline-light" href="https://www.linkedin.com/in/josuemed/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn--outline-light" href="https://github.com/JOSMED18" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-			</div>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year">2026</span> Josué Medina</span>
+      <a href="#top" data-i18n="footer.top">Back to top ↑</a>
+    </div>
+  </footer>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+  <script src="assets/js/main.js"></script>
+</body>
 </html>

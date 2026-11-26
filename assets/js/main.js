@@ -1,145 +1,166 @@
-/*
-	Solid State by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
-*/
+(function () {
+  "use strict";
 
-(function($) {
+  var ES = {
+    "skip": "Ir al contenido",
+    "nav.about": "Sobre mí",
+    "nav.experience": "Experiencia",
+    "nav.projects": "Proyectos",
+    "nav.skills": "Habilidades",
+    "nav.certs": "Certificaciones",
+    "nav.contact": "Contacto",
+    "hero.location": "Managua, Nicaragua",
+    "hero.role": "Líder de IA Aplicada y Analítica de Datos",
+    "hero.lead": "Diseño, opero y establezco el gobierno de equipos de agentes de IA que automatizan flujos de reporte, investigación y entrega, con supervisión humana, acceso de solo lectura a los datos y aprobación previa a cada envío. Transformo operaciones basadas en datos en capacidades de IA confiables, auditables y orientadas a la decisión.",
+    "hero.cta1": "Ver proyectos",
+    "hero.cta2": "Contáctame",
+    "badge.dp600": "Fabric Analytics Engineer",
+    "badge.mit": "MicroMasters · Cadena de suministro",
+    "stat1": "liberadas por día con automatización con IA",
+    "stat2": "agentes de IA especializados diseñados y gobernados",
+    "stat3": "años en analítica y BI",
+    "stat4": "idiomas de trabajo",
+    "about.kicker": "Sobre mí",
+    "about.title": "Analítica, automatización e IA con gobierno integrado",
+    "about.p1": "Soy Ingeniero Industrial especializado en analítica de datos y automatización con IA. Hoy dirijo un equipo de agentes de IA con roles especializados (reportes en Excel, arquitectura y visuales en Power BI, ingesta en BigQuery, investigación, programación y diseño), mientras soy responsable de la priorización, el control de calidad y el gobierno.",
+    "about.p2": "Mi enfoque es que la IA sea útil en entornos regulados y basados en datos: supervisión humana por defecto, acceso de solo lectura a los datos, respaldos obligatorios antes de cada cambio y trazabilidad completa mediante Power Query, sin valores pegados.",
+    "exp.kicker": "Experiencia",
+    "exp.title": "Dónde he trabajado",
+    "contractor": "Contratista",
+    "exp1.date": "Ago 2024 — Hoy",
+    "exp1.role": "Analista de Datos Senior",
+    "exp1.b1": "Diseñé y dirijo un equipo de aproximadamente 12 agentes de IA con roles especializados (reportes en Excel, arquitectura y visuales en Power BI, ingesta de datos en BigQuery, investigación, programación y diseño), bajo mi responsabilidad de priorización, gobierno y control de calidad.",
+    "exp1.b2": "Automaticé flujos recurrentes de ingesta de datos, exportaciones, cálculo de KPIs, formato de reportes y redacción de correos, liberando entre 2 y 4 horas diarias (25-50% de la jornada) que ahora dedico a revisión, diseño de procesos y mejora de la presentación de datos.",
+    "exp1.b3": "Definí e implementé un marco de gobierno de IA con supervisión humana (human-in-the-loop): acceso de solo lectura a los datos, aprobación humana antes de enviar o modificar información, respaldos obligatorios antes de cada cambio y trazabilidad mediante Power Query.",
+    "exp1.b4": "Ejecuto el ciclo analítico de extremo a extremo con BigQuery SQL, Microsoft Fabric, Power BI y Power Query/Power Pivot: modelado, investigación de discrepancias y recomendaciones para el lanzamiento y seguimiento de proyectos.",
+    "exp2.date": "May 2023 — Ago 2024",
+    "exp2.role": "Analista de Datos",
+    "exp2.b1": "Creé, modifiqué y mantuve reportes en Power BI con DAX y Power Query para cada campaña.",
+    "exp2.b2": "Establecí procesos y estructuras de bases de datos para la recolección, el resguardo y la actualización de los conjuntos de datos del departamento de Analítica.",
+    "exp3.date": "Nov 2022 — May 2023",
+    "exp3.role": "Analista de Ventas",
+    "exp3.b1": "Diseñé y programé un formulario para el registro de KPI de ventas con Excel y Python, y gestioné la base de datos y los reportes del departamento para presentar indicadores con mayor agilidad.",
+    "proj.kicker": "Proyectos",
+    "proj.title": "Dashboards destacados",
+    "proj.intro": "Proyectos de Power BI publicados como código fuente PBIP (modelo semántico TMDL + reporte PBIR), con visuales HTML escritos en DAX.",
+    "chip.concept": "Proyecto conceptual",
+    "chip.forecast": "Pronóstico",
+    "chip.html": "Visuales HTML",
+    "chip.ml": "Machine learning",
+    "apex.desc": "Desempeño de ventas y entregas de un distribuidor B2B ficticio. Tres páginas responden dos preguntas operativas: ¿estamos por encima o por debajo de la tendencia reciente? y ¿estamos despachando a tiempo? Incluye KPIs de la semana actual vs las últimas 4 semanas, pronóstico estacional de 12 semanas con rango probable, parámetro what-if de entrega a tiempo y análisis del tiempo de entrega por modo de envío, segmento, región y producto.",
+    "cta.repo": "Ver repositorio",
+    "games.title": "Ventas de Videojuegos",
+    "games.desc": "Cuatro décadas de ventas de videojuegos (1980–2015) en una vista interactiva: un muro de editoras con clic, un globo que rota a la región elegida, un panel de detalle por editora, el juego más vendido de cada época y un tutorial guiado dentro del reporte. Respaldado por un análisis exploratorio en Python.",
+    "proj.more": "Más proyectos",
+    "p1.title": "Web Scraping de Datos Sísmicos",
+    "p1.desc": "Datos recolectados con web scraping en Python de cuatro países y guardados semanalmente en SQL durante más de dos meses, visualizados en Tableau.",
+    "p2.title": "Análisis de la Canasta Básica de Nicaragua",
+    "p2.desc": "Dos décadas de la canasta básica de Nicaragua, obtenidas con web scraping en Python desde el INIDE (que la publica cada mes) y analizadas en Power BI.",
+    "p3.title": "Análisis de Negocio con SQL y Power BI",
+    "p3.desc": "Datos obtenidos de Kaggle. Vistas en SQL y un dashboard en Power BI con hallazgos sobre órdenes, tiempo de entrega, categorías, empleados y socios comerciales.",
+    "p4.title": "Predicción de Precios de Autos",
+    "p4.desc": "Predicción del precio de distintos autos con análisis de correlación y regresión lineal múltiple, verificando los supuestos de la regresión.",
+    "skills.kicker": "Habilidades",
+    "skills.title": "Herramientas",
+    "skills.ai": "IA aplicada",
+    "s.agents": "Diseño y orquestación de equipos de agentes",
+    "s.prompts": "Ingeniería de system prompts",
+    "s.hitl": "Gobierno human-in-the-loop",
+    "s.qc": "Control de calidad de salidas",
+    "skills.bi": "BI y analítica",
+    "s.html": "Visuales HTML en DAX",
+    "skills.data": "Ingeniería de datos",
+    "s.scraping": "Web scraping",
+    "skills.biz": "Negocio",
+    "s.scm": "Analítica de cadena de suministro",
+    "s.forecast": "Pronósticos",
+    "s.kpi": "Diseño de KPIs",
+    "s.pm": "Gestión de proyectos",
+    "certs.kicker": "Certificaciones y educación",
+    "certs.title": "Credenciales",
+    "certs.sub": "Certificaciones",
+    "cert.idb": "Banco Interamericano de Desarrollo",
+    "cert.pmd": "Gestión de Proyectos para el Desarrollo",
+    "cert.udemy": "Power BI — Análisis de Datos y Business Intelligence",
+    "edu.sub": "Educación",
+    "edu1.title": "Lic. Ingeniería Industrial",
+    "edu1.sub": "Universidad Casimiro Sotelo, 2019–2025",
+    "edu2.title": "MITx MicroMasters® en Supply Chain Management",
+    "edu2.sub": "Cursos completados: Supply Chain Fundamentals, Supply Chain Analytics",
+    "lang.sub": "Idiomas",
+    "lang.es": "Español",
+    "lang.native": "Nativo",
+    "lang.en": "Inglés",
+    "lang.fr": "Francés",
+    "contact.title": "Trabajemos juntos",
+    "contact.lead": "Abierto a roles y proyectos de liderazgo en IA, analítica y BI. La forma más rápida de contactarme es por correo.",
+    "footer.top": "Volver arriba ↑"
+  };
 
-	var	$window = $(window),
-		$body = $('body'),
-		$header = $('#header'),
-		$banner = $('#banner');
+  var META = {
+    en: { title: "Josué Medina | Applied AI Lead & Data Analyst" },
+    es: { title: "Josué Medina | Líder de IA Aplicada y Analítica de Datos" }
+  };
 
-	// Breakpoints.
-		breakpoints({
-			xlarge:	'(max-width: 1680px)',
-			large:	'(max-width: 1280px)',
-			medium:	'(max-width: 980px)',
-			small:	'(max-width: 736px)',
-			xsmall:	'(max-width: 480px)'
-		});
+  var nodes = Array.prototype.slice.call(document.querySelectorAll("[data-i18n]"));
+  var EN = {};
+  nodes.forEach(function (el) { EN[el.getAttribute("data-i18n")] = el.innerHTML; });
 
-	// Play initial animations on page load.
-		$window.on('load', function() {
-			window.setTimeout(function() {
-				$body.removeClass('is-preload');
-			}, 100);
-		});
+  function setLang(lang) {
+    if (lang !== "es") lang = "en";
+    nodes.forEach(function (el) {
+      var key = el.getAttribute("data-i18n");
+      var val = lang === "es" ? ES[key] : EN[key];
+      if (typeof val === "string") el.innerHTML = val;
+    });
+    document.documentElement.lang = lang;
+    document.documentElement.setAttribute("data-lang", lang);
+    document.title = META[lang].title;
+    document.querySelectorAll("[data-set-lang]").forEach(function (b) {
+      var on = b.getAttribute("data-set-lang") === lang;
+      b.classList.toggle("is-active", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    try { localStorage.setItem("lang", lang); } catch (e) {}
+  }
 
-	// Header.
-		if ($banner.length > 0
-		&&	$header.hasClass('alt')) {
+  document.querySelectorAll("[data-set-lang]").forEach(function (b) {
+    b.addEventListener("click", function () { setLang(b.getAttribute("data-set-lang")); });
+  });
 
-			$window.on('resize', function() { $window.trigger('scroll'); });
+  var params = new URLSearchParams(location.search);
+  var saved = null;
+  try { saved = localStorage.getItem("lang"); } catch (e) {}
+  var initial = params.get("lang") || saved ||
+    ((navigator.language || "").toLowerCase().indexOf("es") === 0 ? "es" : "en");
+  setLang(initial);
 
-			$banner.scrollex({
-				bottom:		$header.outerHeight(),
-				terminate:	function() { $header.removeClass('alt'); },
-				enter:		function() { $header.addClass('alt'); },
-				leave:		function() { $header.removeClass('alt'); }
-			});
+  // Mobile nav
+  var toggle = document.getElementById("navToggle");
+  var links = document.getElementById("navLinks");
+  toggle.addEventListener("click", function () {
+    var open = links.classList.toggle("is-open");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  links.addEventListener("click", function (e) {
+    if (e.target.tagName === "A") { links.classList.remove("is-open"); toggle.setAttribute("aria-expanded", "false"); }
+  });
 
-		}
+  // Nav border on scroll
+  var nav = document.querySelector(".nav");
+  function onScroll() { nav.classList.toggle("is-scrolled", window.scrollY > 8); }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
 
-	// Menu.
-		var $menu = $('#menu');
+  // Reveal on scroll
+  var revealEls = document.querySelectorAll(".section h2, .timeline__item, .feature, .card, .skill, .creds > div, .stat");
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    revealEls.forEach(function (el) { el.classList.add("reveal"); });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("is-visible"); io.unobserve(en.target); } });
+    }, { rootMargin: "0px 0px -8% 0px" });
+    revealEls.forEach(function (el) { io.observe(el); });
+  }
 
-		$menu._locked = false;
-
-		$menu._lock = function() {
-
-			if ($menu._locked)
-				return false;
-
-			$menu._locked = true;
-
-			window.setTimeout(function() {
-				$menu._locked = false;
-			}, 350);
-
-			return true;
-
-		};
-
-		$menu._show = function() {
-
-			if ($menu._lock())
-				$body.addClass('is-menu-visible');
-
-		};
-
-		$menu._hide = function() {
-
-			if ($menu._lock())
-				$body.removeClass('is-menu-visible');
-
-		};
-
-		$menu._toggle = function() {
-
-			if ($menu._lock())
-				$body.toggleClass('is-menu-visible');
-
-		};
-
-		$menu
-			.appendTo($body)
-			.on('click', function(event) {
-
-				event.stopPropagation();
-
-				// Hide.
-					$menu._hide();
-
-			})
-			.find('.inner')
-				.on('click', '.close', function(event) {
-
-					event.preventDefault();
-					event.stopPropagation();
-					event.stopImmediatePropagation();
-
-					// Hide.
-						$menu._hide();
-
-				})
-				.on('click', function(event) {
-					event.stopPropagation();
-				})
-				.on('click', 'a', function(event) {
-
-					var href = $(this).attr('href');
-
-					event.preventDefault();
-					event.stopPropagation();
-
-					// Hide.
-						$menu._hide();
-
-					// Redirect.
-						window.setTimeout(function() {
-							window.location.href = href;
-						}, 350);
-
-				});
-
-		$body
-			.on('click', 'a[href="#menu"]', function(event) {
-
-				event.stopPropagation();
-				event.preventDefault();
-
-				// Toggle.
-					$menu._toggle();
-
-			})
-			.on('keydown', function(event) {
-
-				// Hide on escape.
-					if (event.keyCode == 27)
-						$menu._hide();
-
-			});
-
-})(jQuery);
+  document.getElementById("year").textContent = new Date().getFullYear();
+})();
